@@ -1,5 +1,5 @@
-resource "aws_s3_bucket" "mit"{
-    bucket_prefix = "posh-study-"
+resource "aws_s3_bucket" "mit" {
+    bucket_prefix = "tf-renamed-"
     force_destroy = true  
     tags = { Owner = "mit" }
 
